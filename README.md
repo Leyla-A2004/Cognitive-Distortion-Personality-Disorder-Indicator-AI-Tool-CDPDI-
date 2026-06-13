@@ -1,0 +1,2 @@
+# Cognitive-Distortion-Personality-Disorder-Indicator-AI-Tool-CDPDI-
+AI-powered tool that analyzes patient  and speech to detect cognitive distortions and personality disorders indicators. It highlights findings with confidence scores, tracks patterns over time, and exports clinical reports. Supports English and Arabic. Designed for therapists, counselors, and researchers — not a substitute for clinical diagnosis.
